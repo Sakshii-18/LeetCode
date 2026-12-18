@@ -21,8 +21,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Sakshii-18/LeetCode/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/Sakshii-18/LeetCode/tree/master/0338-counting-bits) |
 ## Sorting
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Sakshii-18/LeetCode/tree/master/0268-missing-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/Sakshii-18/LeetCode/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
